@@ -1,0 +1,113 @@
+* {
+  padding: 0;
+  margin: 0px;
+}
+.switch-button {
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-size: 20px;
+  background-color: #555;
+  color: white;
+  border: none;
+  box-shadow: inset 0 0 8px #000;
+  transition: 0.1s ease-in-out 0s;
+  cursor: pointer;
+  position:relative;
+  left: -269px;
+  top: 20px;
+  text-align: center;
+}
+
+.switch-button.on {
+  background-color: #00e676;
+  box-shadow: 0 0 15px #00e676;
+  width: 89px;
+}
+
+.switch-button.off {
+  background-color: #ff1744;
+  box-shadow: 0 0 15px #ff1744;
+}
+ img {
+  width: 250px;
+  height: 250px;
+  margin-left: 0;
+}
+
+div h1 {
+  text-align:center ;
+}
+
+.app button {
+ left: 3px;
+ top: 20px;
+
+}
+
+.bulb-glow-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: radial-gradient(
+    circle,
+    rgba(245, 241, 11) 0%,
+    rgba(248, 134, 3, 0.6) 40%,
+    transparent 70%
+  );
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 0%;
+  z-index: 0;
+  pointer-events: none;
+  filter: blur(40px);
+  opacity: 0;
+  animation: circularSpread 0.2s ease-out forwards;
+}
+
+@keyframes circularSpread {
+  0% {
+    background-size: 5%;
+    opacity: 0;
+  }
+  100% {
+    background-size: 250%;
+    opacity: 0.8;
+  }
+}
+
+
+
+
+.bulb {
+  position: relative;
+  z-index: 1;
+}
+
+
+.app {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.center-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+
+
+
+
+
+ 
